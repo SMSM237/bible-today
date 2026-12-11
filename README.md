@@ -1,17 +1,22 @@
-# Bible Today · SMSM
+# Bible Today
 
-Bible Today는 성경 구절과 설교 제목을 날짜별로 저장하고 찬송가를 찾아 듣는 Android 앱입니다. 첫 정식판은 **Bible Today 1.0.0**이며 개발자 표기는 **SMSM**입니다.
+예배에서 읽은 구절을 골라 설교 제목과 함께 저장하고, 나중에 날짜별로 다시 읽는 Android 앱입니다. 같은 장의 번역본을 나란히 비교하거나 찬송가 645곡을 번호·제목으로 찾을 수 있습니다.
+
+| 성경 읽기 | 찬송가 찾기 |
+|:---:|:---:|
+| <img src="docs/screenshots/reader.webp" alt="창세기 1장, 번역 비교 스위치와 설교 구절 선택 버튼" width="292"> | <img src="docs/screenshots/hymns.webp" alt="찬송가 번호·제목 검색창과 곡 목록" width="292"> |
+| 책·장·번역본을 고르고, 설교에 담을 구절을 선택합니다. | 곡을 번호나 제목으로 찾아 듣거나 연속 듣기를 엽니다. |
+
+*Bible Today 1.0.0의 Android UI입니다. 왼쪽에 표시된 PLAY X 번역은 김무송의 번역입니다. [원문과 이용 조건](https://github.com/PLAYX1/playx-bible)*
 
 ## 설치
-
-로컬 프로젝트에서는 같은 APK를 `outputs/` 폴더에서 열 수 있습니다.
 
 - **처음 설치**는 Android 8.0 이상에서 [정식 APK](https://github.com/SMSM237/bible-today/releases/download/v1.0.0/BibleToday-1.0.0-release.apk)를 엽니다.
 - **기존 디버그판에서 전환**할 때는 Android 13 이상에서 기존 앱을 둔 채 [전환용 APK](https://github.com/SMSM237/bible-today/releases/download/v1.0.0/BibleToday-1.0.0-update-from-debug.apk)를 한 번 설치합니다. 설교 기록과 설정은 기기에 유지됩니다. 이후 업데이트에는 일반 정식 APK를 사용합니다. [Android 서명 키 전환 안내](https://source.android.com/docs/security/features/apksigning/v3)
 
 두 파일 모두 SMSM 정식 키로 서명했습니다. 전환용 APK는 이 프로젝트의 기존 디버그판 서명에서 정식 서명으로 넘어갈 수 있도록 서명 이력을 포함합니다.
 
-조작부는 iOS 그룹 배경을 참고한 옅은 회색, 흰 패널과 파란 동작색을 사용합니다. 다크 모드는 검정 바탕과 짙은 회색 패널로 구성합니다. 실제 성경 구절에는 종이색 바탕, 파란 본문, 붉은 절 번호와 노란 선택 표시를 씁니다. [화면과 디자인 기준](DESIGN.md)
+색상·글꼴·다크 모드의 기준은 [디자인 문서](DESIGN.md)에서 확인할 수 있습니다.
 
 ## 사용
 
@@ -72,3 +77,7 @@ python tools/build_bible.py tools/sources/playx.json tools/sources/krv.json app/
 
 - 1.0.0은 정식 서명과 디버그 비활성화를 확인했습니다. Android 16 에뮬레이터에서 0.4.3에 전환용 APK를 설치한 뒤 설교 본문, 영상 링크, YouTube 채널과 다크 모드 설정이 유지됐습니다. 일반 정식 APK로 이어서 업데이트했고, 신규 설치에서도 오프라인 번역 비교, 여러 구절 저장과 다시 열기, 찬송가 검색을 확인했습니다.
 - 폴드8 실기기와 운영 채널의 6일 연속 예약 확인은 남아 있습니다.
+
+## 개발자와 라이선스
+
+개발자 **SMSM** · Copyright © 2026 SMSM. SMSM이 작성한 코드와 문서는 [MIT 라이선스](LICENSE)로 배포합니다. 소프트웨어의 사본이나 중요한 부분을 배포할 때는 저작권 고지와 라이선스 전문을 포함해 주세요. 성경 번역문은 위 판본별 조건을 따릅니다. 폰트와 아이콘의 개별 고지는 [앱 자산](app/src/main/assets)에 수록되어 있습니다.
