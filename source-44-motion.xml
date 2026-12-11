@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="BibleTodayBottomSheetMotion">
+        <item name="android:windowEnterAnimation">@anim/sheet_bottom_enter</item>
+        <item name="android:windowExitAnimation">@anim/sheet_bottom_exit</item>
+    </style>
+    <style name="BibleTodayCenterSheetMotion">
+        <item name="android:windowEnterAnimation">@anim/sheet_center_enter</item>
+        <item name="android:windowExitAnimation">@anim/sheet_center_exit</item>
+    </style>
+</resources>

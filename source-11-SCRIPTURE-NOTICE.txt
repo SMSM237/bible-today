@@ -1,0 +1,32 @@
+Bible Today · SMSM
+
+PLAY X 번역(플레이엑스) · 번역: 김무송 · CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/PLAYX1/playx-bible/tree/57d892a4f55c223f7dd8837359ec9a70354a35d7
+JSON에서 SQLite로 변환했습니다. 본문 문자열은 원본 그대로입니다.
+단일 절 항목 31,104개를 표시합니다. 중복 범위 표기 11개와
+숫자 절 번호가 없는 항목 1개는 원래 키와 본문을 별도 테이블에 보존했습니다.
+
+성경전서 개역한글판 (대한성서공회) · 1961
+https://www.bskorea.or.kr/bbs/board.php?bo_table=copyright_faq&wr_id=5
+디지털 수록본: https://github.com/bluesaurel/Korean-Bible-1961-KRV
+본문 문자열과 권·장·절을 유지해 SQLite로 변환했습니다.
+
+World English Bible · Protestant Edition (66 books) · Public Domain
+https://ebible.org/Scriptures/details.php?id=engwebp
+https://ebible.org/engwebp/copyright.htm
+공식 Verse Per Line 배포본에서 본문을 그대로 옮겼습니다. 본문이 비어 있는
+원본의 5개 번호는 건너뛰고, 나머지 31,098절은 기존 절 번호를 유지합니다.
+
+성경전서 개역개정판 및 성경전서 새번역 © 대한성서공회
+대한성서공회 온라인 성경 플랫폼에서 해당 장을 엽니다.
+https://bible.bskorea.or.kr/copyright_notice
+
+21세기 새찬송가 · 한국찬송가공회
+이전 교회 앱의 찬송가 번호·제목·YouTube 링크를 재사용했습니다.
+47장과 493장의 영상 링크는 한국찬송가공회 찬송가 듣기 목록을 따릅니다.
+https://www.hymnkorea.org/105
+
+Wanted Sans · SIL Open Font License 1.1
+https://github.com/wanteddev/wanted-sans
+전체 라이선스는 WantedSans-OFL.txt에 있습니다.

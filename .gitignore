@@ -1,0 +1,9 @@
+.gradle/
+.idea/
+.release-signing/
+local.properties
+*.iml
+**/build/
+work/
+outputs/
+__pycache__/

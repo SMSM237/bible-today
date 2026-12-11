@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bible_today_orange">#F27B34</color>
+    <color name="bible_today_yellow">#FFE064</color>
+    <color name="bible_today_yellow_clear">#00FFE064</color>
+    <color name="bible_today_rose">#C84177</color>
+    <color name="bible_today_violet">#713DA6</color>
+    <color name="bible_today_parchment">#FFF8ED</color>
+</resources>

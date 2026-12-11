@@ -1,0 +1,29 @@
+plugins {
+    id 'com.android.application' version '8.9.2'
+}
+
+def debugUpgrade = providers.gradleProperty('bibleTodayDebugUpgrade').isPresent()
+if (debugUpgrade) {
+    layout.buildDirectory.set(layout.projectDirectory.dir('build/debugUpgrade'))
+}
+
+android {
+    namespace 'org.bibletoday.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'org.bibletoday.app'
+        minSdk (debugUpgrade ? 33 : 26)
+        targetSdk 36
+        versionCode 13
+        versionName '1.0.0'
+        resValue 'string', 'app_version_name', versionName
+        testInstrumentationRunner 'org.bibletoday.app.BibleInstrumentation'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+

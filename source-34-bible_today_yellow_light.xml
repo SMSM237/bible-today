@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gradient xmlns:android="http://schemas.android.com/apk/res/android"
+    android:type="radial"
+    android:centerX="21"
+    android:centerY="20"
+    android:gradientRadius="37">
+    <item android:color="@color/bible_today_yellow" android:offset="0" />
+    <item android:color="@color/bible_today_yellow" android:offset="0.30" />
+    <item android:color="@color/bible_today_yellow_clear" android:offset="1" />
+</gradient>
